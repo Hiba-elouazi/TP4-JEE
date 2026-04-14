@@ -1,0 +1,17 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+target/
+
+# Tomcat
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
